@@ -1,1 +1,1 @@
-Welcome to the SWDEVTOOL-final wiki!
+[Planning&Design](https://github.com/ball9989/SWDEVTOOL-final/wiki/Planning-&-Design)
